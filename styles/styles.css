@@ -1,0 +1,159 @@
+.main{
+    position: absolute;
+
+    background-color:#0D192C;
+    border-radius: 1rem;
+    box-shadow: 0 25px 50px 0 rgba(0, 0, 0, 0.10);
+
+}
+
+.main{
+    padding: 35px 12px 36px 13px;
+}
+
+
+
+.main__content{
+    padding:1.5rem;
+    background-color:  #15263F;
+}
+
+
+.main__header{
+    color:#FFF;
+    margin-top:1.5rem;
+    font-feature-settings: 'liga' off, 'clig' off;
+    /* Heading */
+    font-family: Outfit;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+
+.main__description{
+    color:#8BACD9;
+    margin-top:1rem;
+    font-feature-settings: 'liga' off, 'clig' off;
+    /* Body */
+    font-family: Outfit;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 26px; /* 144.444% */
+}
+
+.price__current{
+    color:#00FFF8;
+    font-feature-settings: 'liga' off, 'clig' off;
+    /* Caption (Bold) */
+    font-family: Outfit;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+hr{
+    margin-top:2rem;
+    background-color: #2E405A;
+}
+
+.creator{
+    margin-top:1.5rem;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    gap:1rem;
+    color:#8BACD9;
+    font-feature-settings: 'liga' off, 'clig' off;
+    /* Caption */
+    font-family: Outfit;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal
+}
+
+.creator__avatar{
+    width:2rem;
+    height:auto;
+    border-radius: 33px;
+    border:1px solid #FFF;
+}
+
+.creator__name{
+    color:#FFF;
+    font-family: Outfit;
+    font-feature-settings: 'liga' off, 'clig' off;
+
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+.creator__name{
+    font-feature-settings: 'liga' off, 'clig' off;
+    /* Caption */
+    font-family: Outfit;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal
+    color:#FFF;
+}
+
+.price{
+    margin-top:1.5rem;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.price__wrapper{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap:0.5rem;
+}
+
+.price__left{
+    color:#8BACD9;
+    font-feature-settings: 'liga' off, 'clig' off;
+    /* Caption */
+    font-family: Outfit;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+@media (min-width: 768px){
+    .main{
+        top:50%;
+        left:50%;
+        transform: translate(-50%,-50%);
+
+    }
+
+    .main__description{
+        width:300px;
+    }
+
+    .main__img{
+        height:302px;
+        width:auto;
+    }
+    body{
+        background-color: #0D192C;
+    }
+
+}
